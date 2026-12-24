@@ -2,3 +2,6 @@
 __pycache__/
 validation_report.txt
 baseline_report.txt
+decision_report.txt
+product_decision_report.txt
+customer_report.txt
