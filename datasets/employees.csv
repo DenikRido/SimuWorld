@@ -1,0 +1,51 @@
+employee_id,employee_name,store_id,department,designation,monthly_salary,working_hours_per_week,productivity_score,satisfaction_score
+E001,Warjas Nadkarni,ST001,Sales,Sales Executive,23400,45,0.78,0.61
+E002,Ayaan Pandey,ST002,Sales,Sales Executive,25800,45,0.85,0.72
+E003,Raghav Tailor,ST003,Sales,Sales Executive,22100,40,0.78,0.77
+E004,Parth Swaminathan,ST001,Sales,Sales Executive,21700,48,0.86,0.91
+E005,Gautam Bhalla,ST002,Sales,Sales Executive,23600,40,0.76,0.79
+E006,Theodore Bahri,ST003,Sales,Sales Executive,21600,42,0.82,0.70
+E007,Aadi Narula,ST001,Sales,Sales Executive,28100,45,0.62,0.59
+E008,Kalpit Oak,ST002,Sales,Sales Executive,22900,48,0.89,0.82
+E009,Ekiya Bhargava,ST003,Sales,Sales Executive,21700,40,0.87,0.61
+E010,Manbir Dhar,ST001,Sales,Sales Executive,25900,40,0.74,0.67
+E011,Janya Bora,ST002,Sales,Sales Executive,28200,42,0.82,0.89
+E012,Meghana Chaudhuri,ST003,Sales,Sales Executive,24900,42,0.74,0.65
+E013,Chasmum Naidu,ST001,Sales,Sales Executive,26200,40,0.80,0.77
+E014,Nakul Sarkar,ST002,Sales,Sales Executive,21700,40,0.94,0.92
+E015,Edhitha Ghosh,ST003,Sales,Sales Executive,25700,42,0.89,0.77
+E016,Udant Gill,ST001,Sales,Sales Executive,28300,42,0.67,0.69
+E017,Damyanti Menon,ST002,Sales,Sales Executive,26100,42,0.77,0.78
+E018,Peter Agarwal,ST003,Sales,Sales Executive,22200,45,0.81,0.52
+E019,Bachittar Gopal,ST001,Sales,Sales Executive,25900,45,0.70,0.66
+E020,Timothy Chawla,ST002,Sales,Sales Executive,21600,48,0.86,0.83
+E021,Lohit Narula,ST001,Inventory,Stock Associate,22000,48,0.79,0.69
+E022,Wazir Palan,ST002,Inventory,Stock Associate,18700,45,0.81,0.73
+E023,Oliver Chakrabarti,ST003,Inventory,Stock Associate,24400,42,0.82,0.65
+E024,Sanya Apte,ST001,Inventory,Stock Associate,22500,40,0.83,0.74
+E025,Shaurya Krish,ST002,Inventory,Stock Associate,19500,40,0.82,0.89
+E026,Inaya Kunda,ST003,Inventory,Stock Associate,21600,45,0.95,0.77
+E027,Aarav Bava,ST001,Inventory,Stock Associate,22300,48,0.89,0.93
+E028,Raksha Saini,ST002,Inventory,Stock Associate,21700,42,0.82,0.88
+E029,Odika Tailor,ST003,Inventory,Stock Associate,19000,42,0.80,0.70
+E030,Indali Prashad,ST001,Inventory,Stock Associate,21700,48,0.82,0.94
+E031,Varenya Kar,ST001,Customer Support,Support Associate,29200,42,0.89,0.61
+E032,Siya Borah,ST002,Customer Support,Support Associate,22400,42,0.75,0.62
+E033,Chaitaly Bahri,ST003,Customer Support,Support Associate,22900,42,0.89,0.75
+E034,Advika Cheema,ST001,Customer Support,Support Associate,25800,45,0.71,0.66
+E035,Hema Garde,ST002,Customer Support,Support Associate,22100,42,0.87,0.91
+E036,Naveen Borde,ST003,Customer Support,Support Associate,29200,40,0.84,0.89
+E037,Hamsini Subramanian,ST001,Customer Support,Support Associate,27700,45,0.84,0.85
+E038,Raagini Gala,ST002,Customer Support,Support Associate,25500,45,0.98,0.88
+E039,Naksh Bera,ST001,Administration,Administrator,31900,40,0.85,0.88
+E040,Garima Jha,ST002,Administration,Administrator,35600,42,0.73,0.80
+E041,Nimrat Zachariah,ST003,Administration,Administrator,29900,45,0.78,0.77
+E042,Baghyawati Mishra,ST001,Administration,Administrator,31500,48,0.91,0.94
+E043,Gopal Bawa,ST002,Administration,Administrator,37800,48,0.77,0.67
+E044,Vritti Dube,ST003,Administration,Administrator,30900,45,0.77,0.72
+E045,Jalsa Aggarwal,ST001,Management,Store Manager,49300,48,0.81,0.84
+E046,Gagan Menon,ST002,Management,Store Manager,52200,48,0.64,0.44
+E047,Ryan Chatterjee,ST003,Management,Store Manager,54800,42,0.74,0.58
+E048,Samuel Garde,ST001,Management,Store Manager,60900,48,0.73,0.78
+E049,Finn Solanki,ST002,Management,Store Manager,56300,48,0.82,0.77
+E050,Darika Rao,ST003,Management,Store Manager,62600,45,0.73,0.67

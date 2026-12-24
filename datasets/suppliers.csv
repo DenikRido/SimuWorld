@@ -1,0 +1,6 @@
+supplier_id,supplier_name,delivery_time_days,reliability_score,minimum_order_quantity,maximum_supply_capacity
+S001,Circuit Grove,5,0.92,10,1200
+S002,Harvest Lane,2,0.96,20,3000
+S003,Everyday Home,4,0.90,15,2000
+S004,Petal Care,3,0.94,10,1600
+S005,Paper Orchard,6,0.86,10,1200

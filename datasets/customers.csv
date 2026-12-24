@@ -1,0 +1,1001 @@
+customer_id,customer_name,store_id,age,monthly_income,price_sensitivity,brand_loyalty,preferred_category,average_monthly_spending
+C001,Aryan Maharaj,ST002,21,24800,High,Low,Personal Care,1999.25
+C002,Udant Dewan,ST002,57,68100,Medium,Low,Groceries,3365.00
+C003,Gagan Sami,ST003,51,15900,High,Low,Stationery,2083.12
+C004,Ayushman Chander,ST002,37,33300,High,Low,Stationery,3635.88
+C005,Viraj Tiwari,ST001,59,43700,Medium,Low,Stationery,4127.92
+C006,Rushil Saini,ST002,55,55200,High,Medium,Groceries,8747.38
+C007,Saumya Mall,ST002,43,59100,Low,Medium,Personal Care,7005.17
+C008,Nathaniel Sami,ST001,28,61900,Medium,Medium,Electronics,10652.25
+C009,Arunima Dugal,ST002,19,33000,Low,High,Electronics,8028.58
+C010,Gayathri Chaudry,ST001,72,31000,High,Medium,Stationery,5101.46
+C011,Lajita Chatterjee,ST003,34,64100,High,Medium,Electronics,7369.75
+C012,Hemangini Lalla,ST001,35,36000,Medium,Medium,Stationery,5467.00
+C013,Tripti Yadav,ST001,57,19800,High,Low,Household,3168.33
+C014,Kritika Brar,ST001,32,21400,Medium,Medium,Groceries,3386.92
+C015,Janaki Handa,ST001,39,24100,Medium,High,Electronics,6471.67
+C016,Chakradev Kari,ST001,59,52600,Low,Medium,Personal Care,6613.21
+C017,Fariq Kaul,ST001,52,43300,Low,Low,Personal Care,3354.50
+C018,Lajita Mall,ST001,56,58500,Medium,Medium,Household,8852.67
+C019,Janya Gaba,ST001,18,31600,High,High,Stationery,7700.21
+C020,Isha Kadakia,ST002,44,43600,High,Medium,Groceries,6666.29
+C021,Ekbal Garg,ST002,45,56400,Low,Medium,Household,6335.46
+C022,Nihal Shere,ST001,54,33700,High,High,Groceries,9689.75
+C023,Anamika Kanda,ST001,26,51400,Medium,Medium,Household,6727.00
+C024,Daksh Karnik,ST001,27,27800,Medium,Medium,Electronics,4767.21
+C025,Diya Rattan,ST001,62,32800,High,Low,Household,3099.38
+C026,Dominic Kakar,ST001,57,32400,Medium,Low,Household,3159.54
+C027,Simon Tata,ST003,65,20700,High,High,Household,7107.79
+C028,Tara Dhar,ST003,33,52300,Low,Medium,Household,6835.08
+C029,Liam Koshy,ST003,75,30900,Low,Medium,Personal Care,4478.00
+C030,Priya Rastogi,ST002,33,40300,Low,Medium,Household,7160.58
+C031,Theodore Devi,ST002,55,52100,Medium,Low,Groceries,3845.17
+C032,Gavin Batta,ST001,27,51100,Medium,High,Groceries,8907.50
+C033,Michael Dutta,ST003,71,57700,Low,Low,Personal Care,3953.92
+C034,Devansh Rajan,ST003,37,37900,Medium,High,Stationery,9551.46
+C035,Upadhriti Wadhwa,ST003,64,31700,High,Medium,Personal Care,5328.33
+C036,Advay Contractor,ST003,37,38300,Medium,Low,Personal Care,3451.92
+C037,Harini Choudhury,ST002,63,15800,High,Low,Stationery,1207.29
+C038,Radhika Dugar,ST003,44,18000,High,High,Stationery,6464.54
+C039,Aarush Lall,ST003,21,19300,High,Low,Household,1378.50
+C040,Yashica Cherian,ST001,29,23100,High,Low,Electronics,2302.21
+C041,Yashica Issac,ST003,57,49800,High,High,Personal Care,12051.21
+C042,Kashvi Edwin,ST001,29,24300,High,Medium,Personal Care,5176.04
+C043,Ekiya Suresh,ST003,33,32500,High,Medium,Groceries,5331.83
+C044,Isaac Patil,ST003,49,81700,Medium,Low,Stationery,4854.67
+C045,Wriddhish Bhardwaj,ST001,32,32900,High,High,Stationery,8619.38
+C046,Farhan Chada,ST002,25,60000,Medium,Low,Groceries,2170.96
+C047,Ekapad Walia,ST001,54,23900,Medium,Low,Household,1921.29
+C048,Kabir Soman,ST003,57,35700,High,Medium,Electronics,5747.67
+C049,Alka Wable,ST003,60,23700,Low,Low,Electronics,2725.17
+C050,Siddharth Zacharia,ST002,72,33200,Medium,Medium,Groceries,5118.29
+C051,Devika Rastogi,ST003,25,63500,High,Low,Groceries,3274.67
+C052,Raksha Varughese,ST001,42,15500,High,Low,Groceries,1565.75
+C053,Jai Kota,ST001,31,50800,High,Medium,Electronics,8299.50
+C054,Devansh Nigam,ST002,70,45600,Medium,High,Household,9508.25
+C055,Victor Kannan,ST001,49,28800,Low,Low,Personal Care,2664.62
+C056,Ekavir Bhargava,ST002,23,18100,High,Low,Groceries,2248.96
+C057,Ekansh Balay,ST001,58,41600,Medium,High,Household,7161.12
+C058,Ekavir Varkey,ST002,20,29900,High,High,Groceries,10866.50
+C059,Arya Sunder,ST002,33,45500,High,Medium,Personal Care,6082.29
+C060,Kevin Solanki,ST003,59,40500,Medium,Low,Personal Care,2371.88
+C061,Urvashi Ray,ST001,47,96500,Low,Medium,Stationery,8622.12
+C062,Girindra Chatterjee,ST003,62,35100,Low,Low,Electronics,2721.33
+C063,Irya Sampath,ST002,51,22800,High,Low,Stationery,1776.67
+C064,Unni Bhagat,ST001,66,44100,Medium,Medium,Groceries,6375.75
+C065,Darsh Rau,ST002,50,45100,Low,Medium,Electronics,8139.75
+C066,Ikbal Kothari,ST002,21,84500,Low,Medium,Personal Care,6727.04
+C067,Ranveer Yadav,ST001,22,63300,Low,Medium,Electronics,10260.12
+C068,Logan Sami,ST002,63,48700,Medium,Low,Electronics,2813.96
+C069,Arya Shere,ST001,20,89500,High,Medium,Stationery,9936.17
+C070,Faqid Savant,ST002,39,20800,High,High,Groceries,8775.50
+C071,Chandresh Zachariah,ST002,18,28100,Medium,High,Household,7783.88
+C072,Girik Khalsa,ST002,35,24000,Low,Medium,Groceries,3453.38
+C073,Niharika Sunder,ST003,52,32300,Low,Medium,Electronics,4914.62
+C074,Tanay Rattan,ST001,28,18800,High,Low,Electronics,3208.50
+C075,Nitesh Raghavan,ST003,45,56700,Low,Low,Electronics,2898.42
+C076,Madhavi Lanka,ST003,75,35400,High,Medium,Household,6426.67
+C077,Bhavika Sampath,ST003,22,17800,High,Low,Household,2342.04
+C078,Mohammed Gupta,ST003,21,22900,High,Medium,Electronics,4454.92
+C079,Teerth Bhardwaj,ST001,33,47500,Medium,Medium,Groceries,6894.17
+C080,Dipta Bhandari,ST002,65,63400,Medium,Low,Groceries,3873.00
+C081,Vansha Thakkar,ST001,41,120000,Low,Low,Household,7282.29
+C082,Dakshesh Trivedi,ST003,55,198600,Low,Medium,Stationery,15146.58
+C083,Quincy Biswas,ST002,19,50200,High,High,Personal Care,9928.67
+C084,Wahab Raval,ST001,60,23200,Low,Medium,Stationery,4150.83
+C085,Yatin Baral,ST003,21,12400,Medium,Medium,Electronics,2489.42
+C086,Oni Virk,ST001,59,46300,Low,Low,Groceries,3565.62
+C087,Advika Jayaraman,ST002,26,25600,High,Medium,Personal Care,4718.29
+C088,William Lanka,ST002,67,31800,High,Low,Groceries,2699.62
+C089,Karan Mital,ST001,35,28600,High,Medium,Stationery,4900.50
+C090,Diya Bora,ST002,28,37000,Medium,High,Household,8655.88
+C091,Tara Chaudhry,ST003,37,71900,Medium,Medium,Groceries,7455.67
+C092,Tanay Toor,ST001,18,43600,High,Low,Stationery,3454.00
+C093,Kevin Palla,ST002,27,36700,Medium,Low,Household,3134.75
+C094,Yash Pingle,ST001,52,22600,High,Low,Stationery,3349.67
+C095,Nakul Sarma,ST002,35,15900,High,Medium,Household,3618.25
+C096,Abhiram Mistry,ST001,38,30600,Medium,High,Electronics,9436.46
+C097,Krish Lalla,ST003,64,38800,High,Low,Personal Care,3126.96
+C098,Hredhaan Dugal,ST003,25,105800,Low,Medium,Electronics,9055.38
+C099,Baghyawati Kade,ST001,40,43000,Medium,Medium,Personal Care,6157.46
+C100,Samar Lalla,ST001,28,68700,High,Low,Household,3780.33
+C101,Zayan Behl,ST002,46,30400,Low,Low,Personal Care,2587.79
+C102,Pallavi Malhotra,ST002,37,20800,Medium,Medium,Stationery,4383.50
+C103,Aarush Nath,ST002,20,23500,Medium,Medium,Household,4434.67
+C104,Adweta Edwin,ST001,22,26800,Medium,Medium,Stationery,5250.71
+C105,Prisha Andra,ST001,67,129000,Low,Medium,Electronics,15001.83
+C106,Faqid Dixit,ST003,21,25500,Low,High,Electronics,6647.00
+C107,Kala Divan,ST002,63,63400,Low,High,Stationery,11960.38
+C108,Joshua Barman,ST003,71,24300,Medium,High,Household,8197.17
+C109,Janya Baral,ST002,45,66800,High,High,Household,15341.00
+C110,Shivansh Krish,ST003,36,49400,High,High,Electronics,9513.96
+C111,Irya Ray,ST001,63,36700,Medium,High,Groceries,10650.62
+C112,Warjas Gaba,ST001,74,39100,Medium,Medium,Personal Care,5803.38
+C113,Nitara Bakshi,ST003,24,27900,Low,High,Stationery,8124.42
+C114,Gaurangi Sabharwal,ST003,73,51100,Low,High,Stationery,11242.08
+C115,Amara Dutta,ST001,72,31100,Medium,Medium,Household,4698.79
+C116,Lavanya Barad,ST002,26,20400,Medium,Medium,Household,3692.62
+C117,Tristan Iyengar,ST002,21,19800,High,Medium,Electronics,4374.96
+C118,Inaya Mody,ST002,59,44000,Low,High,Electronics,9744.50
+C119,Udant Bajwa,ST001,22,95300,Low,Medium,Household,9355.29
+C120,Mohini Narasimhan,ST003,52,43700,Medium,High,Household,11959.50
+C121,Ekaraj Mallick,ST001,21,37500,High,High,Electronics,7897.38
+C122,Yashodhara Ratta,ST002,58,46800,Medium,High,Household,10907.29
+C123,Ayaan D’Alia,ST001,31,82000,Low,Low,Personal Care,5323.50
+C124,Pranav Lanka,ST001,23,45100,High,Medium,Stationery,6918.17
+C125,Ikbal Saraf,ST002,21,31900,Medium,High,Stationery,8197.00
+C126,Dipta Sarin,ST001,28,73500,Medium,High,Groceries,11461.00
+C127,Lekha Gupta,ST002,49,50600,Medium,High,Groceries,14063.42
+C128,Chaitanya Sarin,ST001,22,93100,Low,Medium,Stationery,9930.54
+C129,Zinal Yohannan,ST003,64,44200,Medium,Medium,Personal Care,4827.46
+C130,Januja Sankar,ST003,53,20400,High,Low,Groceries,3102.29
+C131,Ganga Murthy,ST003,35,18800,High,High,Personal Care,6334.46
+C132,Charita Tripathi,ST001,75,99200,Low,Low,Electronics,5474.21
+C133,Nilima Narain,ST001,56,103200,Medium,Medium,Household,10099.54
+C134,Chakrika Datta,ST002,56,36200,High,High,Groceries,11133.04
+C135,Osha Raghavan,ST002,28,32400,Medium,Medium,Stationery,5113.75
+C136,Charvi Ravi,ST001,59,89400,Medium,Low,Electronics,6126.25
+C137,Daksha Mangat,ST001,50,21800,High,Low,Stationery,2465.50
+C138,Qushi Nagy,ST002,75,24500,High,High,Groceries,9004.04
+C139,Riya Sathe,ST001,45,57000,Low,Medium,Electronics,7297.83
+C140,Yasti Solanki,ST002,57,32200,Low,Low,Personal Care,2596.33
+C141,Frado Mander,ST001,37,39900,High,Medium,Personal Care,5573.79
+C142,Girik Keer,ST001,20,36600,Low,Low,Electronics,4764.29
+C143,Umang Issac,ST002,25,48200,Low,High,Electronics,9903.92
+C144,Aryan Batra,ST002,68,86700,Low,Medium,Electronics,9371.62
+C145,Vaishnavi Bora,ST002,60,42000,Medium,Low,Household,3374.92
+C146,Oeshi Hayer,ST002,39,57000,Medium,Low,Electronics,4490.33
+C147,Warda Ratta,ST003,58,13000,High,Medium,Personal Care,2434.25
+C148,Manbir Ahluwalia,ST002,18,38900,Low,Medium,Electronics,5503.96
+C149,Pavani Kanda,ST002,20,25200,Medium,High,Personal Care,7142.04
+C150,Zarna Shetty,ST003,47,20500,Medium,Medium,Stationery,3858.96
+C151,Zaid Dara,ST002,54,24700,High,Medium,Personal Care,5107.75
+C152,Kiaan Shetty,ST003,72,33300,High,Low,Stationery,2246.04
+C153,Saanvi Thaman,ST003,62,66200,Medium,Low,Stationery,2325.83
+C154,Sanaya Dutt,ST001,32,19300,Medium,High,Electronics,6672.17
+C155,Shivani Lad,ST002,65,40700,Medium,Low,Groceries,3324.67
+C156,Aradhana Verma,ST002,46,30600,Medium,High,Personal Care,9098.62
+C157,William Maharaj,ST003,65,33400,Low,Medium,Groceries,4929.25
+C158,Faras Mangal,ST002,28,69400,Low,Low,Personal Care,4990.25
+C159,Anita Nayak,ST001,19,53800,Low,Low,Personal Care,4054.29
+C160,Faris Devi,ST002,21,83500,Low,Low,Stationery,5294.29
+C161,Vihaan Rajagopal,ST001,75,36700,Low,High,Groceries,8493.96
+C162,Tanish Bhatt,ST003,22,27300,High,Medium,Groceries,6624.00
+C163,Nikita Narayanan,ST002,72,35400,Medium,Medium,Electronics,5627.88
+C164,Ojasvi Bhatia,ST002,60,45700,High,Medium,Groceries,10156.46
+C165,Osha Ramachandran,ST003,26,44100,Medium,Medium,Groceries,6082.25
+C166,Lajita Sood,ST002,68,22000,High,High,Household,8280.12
+C167,Indira Misra,ST002,26,42000,Low,High,Household,9380.21
+C168,Oni Yohannan,ST003,26,45300,Medium,Medium,Stationery,5071.25
+C169,Vinaya Kanda,ST003,51,159700,Low,High,Personal Care,20738.92
+C170,Rajata Sunder,ST003,34,112300,Low,High,Personal Care,15414.29
+C171,Lopa Nayar,ST001,34,25000,High,Medium,Electronics,5655.67
+C172,Noah Sibal,ST002,29,34200,High,Medium,Household,5449.00
+C173,Avi Ramesh,ST001,53,17900,High,Low,Personal Care,2875.67
+C174,Fiyaz Sangha,ST003,19,28900,Low,High,Groceries,7839.96
+C175,Triya Gopal,ST002,32,47600,Low,High,Household,10395.38
+C176,Abha Raghavan,ST002,50,77600,Low,Low,Personal Care,6009.54
+C177,Siddharth Sha,ST001,46,26800,High,High,Personal Care,10148.21
+C178,Geetika Raghavan,ST001,58,27900,Medium,High,Stationery,5132.96
+C179,Oviya Krishnan,ST002,30,12300,High,Low,Household,1541.17
+C180,Upma Bahl,ST001,55,36600,High,Medium,Groceries,7180.25
+C181,Inaya Kapur,ST001,62,22300,High,High,Groceries,8983.38
+C182,Banjeet Balasubramanian,ST003,40,29900,High,High,Personal Care,7598.00
+C183,Ryan Bahri,ST003,32,24700,High,Low,Household,4031.00
+C184,William Date,ST001,50,38000,Low,Medium,Household,7081.17
+C185,Ishwar Kamdar,ST001,51,15200,High,Medium,Electronics,3421.46
+C186,Aahana Pillay,ST003,23,17900,High,Low,Household,1824.75
+C187,Ishwar Gade,ST002,50,129000,Medium,Medium,Groceries,9815.67
+C188,Hritik Bal,ST002,26,19700,High,Low,Household,2415.46
+C189,Keya Ranganathan,ST001,50,21900,Medium,Low,Stationery,1570.38
+C190,Faqid Kibe,ST001,72,109900,Low,Medium,Personal Care,9597.62
+C191,Charvi Dara,ST001,49,197700,Low,Medium,Household,14793.21
+C192,Idika Walia,ST002,62,21000,Low,Medium,Stationery,3145.04
+C193,Kamala Biswas,ST001,35,32700,High,High,Stationery,7957.04
+C194,Advik Salvi,ST001,71,48300,High,Medium,Household,6469.21
+C195,Hitesh Sant,ST002,65,103500,Low,Low,Personal Care,4154.67
+C196,Tripti Dua,ST003,71,23200,High,Low,Groceries,2977.38
+C197,Patrick Vig,ST003,61,35000,Medium,Low,Stationery,2642.46
+C198,Veda Shroff,ST002,55,61300,Low,Medium,Groceries,6595.42
+C199,Amrita Naidu,ST002,48,50800,High,Low,Groceries,3700.62
+C200,Gabriel Mallick,ST002,71,32500,Medium,Low,Electronics,2618.17
+C201,Yagnesh Shetty,ST001,67,37200,High,Low,Stationery,2599.42
+C202,Gayathri Balakrishnan,ST002,42,18800,High,Medium,Groceries,4591.08
+C203,Ekta Gopal,ST002,22,35100,High,Medium,Stationery,6429.92
+C204,Simon Pant,ST002,18,34500,Medium,High,Electronics,8202.62
+C205,Harini Mammen,ST003,31,45400,High,High,Household,13580.38
+C206,Advaith Varughese,ST003,21,29500,Medium,Medium,Household,4964.21
+C207,Frederick Khurana,ST001,30,51800,Medium,Low,Household,2749.21
+C208,Vrinda Khosla,ST002,24,69800,Low,Medium,Electronics,9790.96
+C209,Vritti Sem,ST001,74,43600,Low,Low,Electronics,4725.42
+C210,Girik Menon,ST002,23,48500,Medium,Medium,Groceries,6663.12
+C211,Nidhi Kohli,ST001,54,41200,High,Medium,Household,6937.08
+C212,Jyoti Solanki,ST001,38,40000,High,Medium,Personal Care,6010.71
+C213,Pavani Narayanan,ST003,28,26900,High,Low,Household,2653.38
+C214,Sudiksha Madan,ST002,58,47600,High,Medium,Groceries,6869.96
+C215,Zayan Kashyap,ST003,74,37900,Medium,High,Groceries,10259.29
+C216,Reyansh Mutti,ST001,63,126500,Low,High,Personal Care,18124.12
+C217,Qasim Handa,ST001,74,95000,Low,Medium,Household,9775.96
+C218,Veda Malhotra,ST002,52,49500,Medium,Medium,Stationery,7599.71
+C219,Harish Hari,ST001,57,26300,Medium,Low,Household,1846.71
+C220,Utkarsh Patel,ST001,26,21700,High,Medium,Household,3898.83
+C221,Chasmum Atwal,ST003,67,77000,Medium,Medium,Electronics,8943.00
+C222,Anusha Bath,ST001,61,46200,Medium,Low,Electronics,3911.42
+C223,Brinda Date,ST001,32,52100,High,Medium,Stationery,7822.00
+C224,Harshil Arora,ST002,38,15300,Low,High,Groceries,5122.29
+C225,Upasna Srinivas,ST002,53,66600,Low,Medium,Household,7320.25
+C226,Harini Gour,ST002,18,51400,High,Medium,Household,7124.88
+C227,Zayyan Sridhar,ST002,65,21700,High,Medium,Electronics,5228.38
+C228,Dhruv Rattan,ST003,34,30900,High,Medium,Household,4452.08
+C229,Ethan Bera,ST001,22,46200,Low,Medium,Groceries,7486.54
+C230,Manthan Modi,ST002,37,41200,Medium,Low,Electronics,2948.54
+C231,Yuvraj Dani,ST002,66,34100,High,Medium,Household,5217.38
+C232,Upkaar Virk,ST003,33,37800,High,Medium,Household,6250.54
+C233,Shravya Savant,ST002,49,34800,Medium,Low,Electronics,2541.58
+C234,Pushti Mody,ST002,65,43500,Medium,High,Household,10880.42
+C235,Hardik Johal,ST001,19,89900,Low,Low,Personal Care,6134.92
+C236,Aishani Bumb,ST001,62,12000,Medium,Medium,Groceries,2708.83
+C237,Wriddhish Ghose,ST001,34,35100,Medium,Medium,Stationery,4533.54
+C238,Naksh Agate,ST002,58,44100,High,Medium,Personal Care,6963.58
+C239,Shravya Singhal,ST001,28,47100,Low,Medium,Personal Care,7141.58
+C240,Bachittar Kata,ST002,26,32600,Medium,High,Electronics,8666.50
+C241,Barkha Setty,ST001,63,15200,Medium,Medium,Personal Care,4129.67
+C242,Vivaan Lalla,ST003,64,47900,Low,Medium,Groceries,6673.79
+C243,Pavani Contractor,ST003,74,103400,Low,Medium,Personal Care,6759.08
+C244,Manthan Lata,ST001,57,17200,Low,Low,Stationery,2916.83
+C245,Ekbal Bhasin,ST001,45,64300,Medium,Low,Groceries,4397.08
+C246,Damyanti Mani,ST001,29,33400,High,Medium,Groceries,5496.38
+C247,Jeet Sidhu,ST003,35,38700,Medium,Low,Electronics,3784.83
+C248,Neha Magar,ST001,55,22400,Low,Medium,Personal Care,4989.50
+C249,Raksha Buch,ST002,38,33300,Low,Medium,Personal Care,4139.00
+C250,Rachana Naidu,ST002,46,81800,Medium,Medium,Household,8934.42
+C251,Atharv Chand,ST003,27,55100,Low,Low,Electronics,1949.92
+C252,Ansh Luthra,ST002,43,103700,Low,High,Groceries,22425.79
+C253,Parth Singhal,ST002,31,76400,Low,Medium,Household,8273.67
+C254,Arunima Golla,ST003,24,50900,High,Medium,Stationery,6286.79
+C255,Vyanjana Chand,ST001,25,104400,Low,Low,Electronics,3740.33
+C256,Ijaya Rege,ST003,48,50900,Medium,Medium,Groceries,7096.79
+C257,Ekani Cheema,ST001,39,63100,Medium,Low,Personal Care,4840.50
+C258,Forum Sabharwal,ST002,23,34000,High,Medium,Groceries,6075.67
+C259,Bhavya Rattan,ST003,47,41500,Medium,Medium,Stationery,5810.08
+C260,Suhani Chakrabarti,ST002,27,27300,High,High,Stationery,7599.38
+C261,Zayyan Naik,ST002,18,68900,Low,Medium,Groceries,8558.08
+C262,Netra Varkey,ST001,25,20900,High,Medium,Personal Care,3709.62
+C263,Turvi Sachdev,ST002,44,61500,Low,Low,Personal Care,2665.58
+C264,Raghav Vasa,ST002,73,36000,Medium,Medium,Personal Care,4222.08
+C265,Wishi Sathe,ST002,32,76200,Low,Medium,Electronics,8350.79
+C266,Samar Loke,ST002,34,60500,Low,Medium,Electronics,6217.17
+C267,Bhavna Sarma,ST001,32,108900,Low,Low,Groceries,4714.92
+C268,Jairaj Balakrishnan,ST001,38,59800,High,Low,Electronics,5811.58
+C269,Nathan Mukhopadhyay,ST001,59,16800,High,Low,Groceries,3199.71
+C270,Nikita Chander,ST002,36,38600,Low,High,Personal Care,7562.42
+C271,Ishaan Shenoy,ST001,56,21000,High,Medium,Household,3812.21
+C272,Mitesh Tara,ST003,70,30100,High,Low,Groceries,3497.38
+C273,Yashodhara Mahajan,ST002,72,91800,Low,High,Electronics,14817.12
+C274,Vasudha Sodhi,ST001,50,56800,Low,Low,Groceries,3907.04
+C275,Tanmayi Dhillon,ST002,59,27200,High,Medium,Household,5107.75
+C276,Rayaan Trivedi,ST003,71,22900,High,Medium,Personal Care,3247.88
+C277,Ekaraj Majumdar,ST001,63,40700,Medium,High,Groceries,9616.71
+C278,Harini Tripathi,ST001,35,20500,High,Medium,Groceries,5695.88
+C279,Aarnav Mandal,ST001,25,27700,High,Medium,Household,5321.96
+C280,Vrishti Dixit,ST001,24,47500,High,High,Electronics,12987.96
+C281,Veda Pai,ST003,69,75500,High,Low,Groceries,6717.33
+C282,Krishna Shah,ST003,50,55900,Low,High,Electronics,10479.88
+C283,Ranbir Khare,ST001,35,12000,High,High,Household,7851.96
+C284,Vivaan Roy,ST003,38,47300,Medium,High,Household,9301.21
+C285,Eesha Solanki,ST001,34,41600,Medium,Low,Household,2855.00
+C286,Libni Doshi,ST002,64,50200,Low,Low,Personal Care,2699.04
+C287,Balhaar Date,ST003,53,97300,Low,Medium,Groceries,8973.38
+C288,Harish Sarraf,ST002,69,12900,High,Medium,Stationery,4261.83
+C289,Tanmayi Aurora,ST001,35,28900,High,Medium,Stationery,5222.21
+C290,Nimrat Dubey,ST002,45,55400,Low,High,Electronics,11949.79
+C291,Upasna Lanka,ST003,25,16800,High,Medium,Stationery,3956.83
+C292,Mitali Buch,ST001,74,90100,Low,Medium,Electronics,7617.79
+C293,Lajita Nadig,ST001,47,49000,Medium,Medium,Groceries,8104.04
+C294,Balendra Biswas,ST001,50,63700,Medium,Low,Household,2945.75
+C295,Bhavna Karan,ST002,41,29200,Low,Low,Electronics,2936.42
+C296,Radha Chaudhari,ST002,33,62600,Medium,Low,Groceries,4295.83
+C297,Sachi Ganesan,ST003,73,72000,High,High,Electronics,15012.67
+C298,Ayush Batra,ST003,46,45500,Medium,Medium,Household,4143.42
+C299,Daksh Memon,ST003,57,45500,Medium,Medium,Stationery,6212.12
+C300,Kavya Sankar,ST003,20,46400,Low,Medium,Stationery,4201.88
+C301,Yash Wali,ST001,34,24900,Medium,Medium,Groceries,4522.96
+C302,Pranit Garde,ST002,64,36900,Medium,High,Household,9461.83
+C303,Farhan Raja,ST001,23,36800,Medium,High,Household,8932.71
+C304,Widisha Dhar,ST001,23,49400,High,Medium,Household,8010.54
+C305,Triya Kumar,ST003,64,69300,Low,High,Personal Care,11737.42
+C306,Aadhya Andra,ST002,35,22300,High,Medium,Stationery,4801.17
+C307,Bhavna Dugar,ST003,33,37300,Medium,Medium,Household,4763.08
+C308,Riya Pai,ST002,50,90300,Low,High,Electronics,14948.46
+C309,Panini Krishna,ST002,29,26600,Medium,Medium,Stationery,4406.21
+C310,Chasmum Issac,ST002,20,25400,High,Medium,Stationery,5420.42
+C311,Vasudha Chhabra,ST001,18,44700,High,Medium,Groceries,7682.96
+C312,Lakshmi Parmer,ST001,22,63600,Medium,Medium,Household,7087.33
+C313,Chakrika Bains,ST002,27,40300,Low,Medium,Stationery,4833.08
+C314,Anvi Anand,ST001,58,83100,Medium,Medium,Household,9975.42
+C315,Watika Mangat,ST003,35,64100,Medium,Medium,Household,9045.75
+C316,Indira Kanda,ST001,22,63600,Low,Low,Stationery,3511.58
+C317,Zashil Devan,ST001,18,54300,Medium,High,Stationery,10616.04
+C318,Balveer More,ST003,45,143900,Low,Medium,Household,10470.25
+C319,Bahadurjit Patla,ST001,66,35700,High,High,Electronics,9595.00
+C320,Gautam Merchant,ST003,37,13300,High,Low,Household,2372.71
+C321,Ojasvi Gill,ST002,21,96700,Low,Medium,Personal Care,10457.17
+C322,Kevin Zacharia,ST001,31,31100,High,Medium,Groceries,7764.08
+C323,Yachana Mahajan,ST002,46,42400,High,High,Household,10494.33
+C324,Aarini Subramaniam,ST002,28,82200,Low,Low,Personal Care,4309.58
+C325,Hamsini Contractor,ST003,74,16600,High,High,Electronics,6660.25
+C326,Faqid Dhaliwal,ST003,62,20100,High,Medium,Household,3542.79
+C327,Mekhala Pau,ST002,37,16600,Low,Medium,Personal Care,3429.67
+C328,Megha Atwal,ST002,73,25800,High,Medium,Groceries,4656.50
+C329,Jatin Sha,ST001,36,50900,High,Low,Household,3874.79
+C330,Adweta Raj,ST002,26,53400,Low,Medium,Personal Care,7392.88
+C331,Hritik Kaur,ST003,72,46600,Medium,Low,Electronics,3071.71
+C332,Aryan Narang,ST002,73,18400,Medium,Medium,Personal Care,2705.62
+C333,Dev Shetty,ST002,36,12000,High,Medium,Groceries,2701.62
+C334,Nilima Dada,ST002,52,41200,High,Medium,Groceries,7690.00
+C335,Chakradev Barad,ST003,28,30900,Medium,Low,Personal Care,3204.00
+C336,Waida D’Alia,ST003,55,51500,Medium,Low,Electronics,3819.33
+C337,Wahab Yogi,ST001,58,58800,Low,Low,Electronics,3778.42
+C338,Lipika Setty,ST001,59,43200,High,Low,Household,3601.79
+C339,Oni Dubey,ST002,50,60800,Medium,Medium,Stationery,7721.00
+C340,Hardik Suri,ST002,58,45400,Medium,Low,Electronics,3237.79
+C341,Ati Bali,ST002,50,53500,Medium,High,Personal Care,10333.17
+C342,Teerth Sawhney,ST001,65,27100,Low,Low,Electronics,2191.83
+C343,Warinder Patil,ST002,28,36200,High,Low,Household,3016.42
+C344,Jhalak Parmer,ST002,46,44600,Medium,High,Household,8801.75
+C345,Mitali Majumdar,ST002,42,62800,Low,Low,Household,3585.79
+C346,Jason Sha,ST002,48,32200,Medium,Medium,Electronics,6596.75
+C347,Simon Bail,ST002,26,53300,Low,High,Personal Care,11943.62
+C348,Gauri Kohli,ST002,36,34600,High,High,Groceries,9502.71
+C349,Samesh Biswas,ST003,73,37500,Medium,Medium,Personal Care,4209.46
+C350,Tarak Kaul,ST002,24,63100,Medium,Low,Personal Care,4407.04
+C351,Manbir Agate,ST002,54,13400,High,Medium,Household,3599.25
+C352,Maanav De,ST002,56,19600,High,High,Groceries,8846.88
+C353,Owen Choudhary,ST001,45,17700,High,High,Personal Care,8190.17
+C354,Karan Aurora,ST001,19,12000,High,Low,Stationery,2036.04
+C355,Wazir Naik,ST002,19,27500,Low,Medium,Stationery,5074.54
+C356,Owen Lanka,ST003,33,60400,High,Medium,Stationery,6259.75
+C357,Jonathan Sama,ST002,23,34200,High,Low,Groceries,2183.62
+C358,Devansh Soni,ST001,23,44600,Low,Medium,Household,5684.12
+C359,Janaki Varghese,ST002,27,72800,High,Low,Groceries,6122.42
+C360,Siya Thakur,ST001,29,83000,Medium,Medium,Stationery,10010.04
+C361,Caleb Verma,ST003,66,38500,High,Low,Stationery,2685.50
+C362,Tara Balasubramanian,ST003,55,84200,Low,Medium,Stationery,7238.83
+C363,Varenya Ratti,ST002,19,42100,Medium,Low,Electronics,3157.29
+C364,Hritik Swaminathan,ST002,54,25200,Medium,Medium,Groceries,5785.33
+C365,Ethan Buch,ST001,25,28800,High,Low,Personal Care,2980.54
+C366,Manbir Bhatti,ST002,42,17700,High,High,Personal Care,6865.46
+C367,Anvi Nair,ST003,20,24500,High,Low,Groceries,1650.71
+C368,Chaitaly Setty,ST002,23,32900,Low,Medium,Electronics,4572.96
+C369,Hardik Contractor,ST002,25,62200,Medium,Low,Electronics,3752.75
+C370,Qushi Seth,ST002,43,103100,Medium,Low,Personal Care,5593.75
+C371,Odika Nori,ST001,44,18700,High,Low,Household,2921.46
+C372,Mohini Sagar,ST001,38,49600,High,Low,Household,2905.88
+C373,Dhriti Sane,ST001,53,22600,High,Low,Stationery,1888.17
+C374,Aadhya Prasad,ST002,59,51900,Low,Medium,Electronics,6003.00
+C375,Urvi Bhavsar,ST003,60,37200,Low,Medium,Personal Care,4940.79
+C376,Frederick Chander,ST002,51,14600,Medium,Low,Groceries,1588.33
+C377,Gopal Pradhan,ST001,49,66600,Medium,Medium,Stationery,6017.46
+C378,Darpan Narayan,ST001,46,28700,Medium,Medium,Stationery,3891.58
+C379,Nirja Pandya,ST001,31,29800,Medium,Low,Household,2668.33
+C380,Charan Mani,ST003,46,22200,Low,Medium,Groceries,4551.92
+C381,Indira Chawla,ST002,18,27900,Low,Low,Groceries,2444.42
+C382,Mohammed Subramaniam,ST003,74,50600,High,Low,Electronics,4554.50
+C383,Hritik Palla,ST003,39,36000,Medium,Medium,Stationery,4730.38
+C384,Ishwar Mallick,ST001,61,47900,Medium,High,Electronics,10248.79
+C385,Pushti Bal,ST002,73,48800,Low,High,Household,8671.75
+C386,Ayush Gole,ST003,46,82700,High,High,Household,15204.29
+C387,Dayamai Nori,ST002,67,33100,Medium,Medium,Personal Care,5420.38
+C388,Abeer Golla,ST001,45,17800,High,Low,Stationery,1838.75
+C389,Nandini Boase,ST003,25,71900,High,Medium,Household,9295.54
+C390,Azaan Chand,ST003,19,33300,High,Low,Personal Care,3279.12
+C391,Krisha Saini,ST002,25,73800,Low,Low,Household,5420.79
+C392,Harita Dugar,ST002,72,49400,Low,Low,Household,3696.58
+C393,Devika Nair,ST001,45,37200,Medium,Medium,Electronics,6409.46
+C394,Charles Dugal,ST003,36,48500,Medium,Medium,Groceries,6651.58
+C395,Chandran Bumb,ST002,43,117000,Low,Low,Household,4982.46
+C396,Saanvi Samra,ST001,32,125400,Low,Medium,Electronics,10795.00
+C397,Riya Sachdeva,ST002,68,41600,High,Medium,Groceries,7163.92
+C398,Tanveer Vala,ST003,75,43700,Medium,High,Household,7164.25
+C399,Hemani Sani,ST003,22,72300,High,Low,Household,3857.88
+C400,Bhanumati Sur,ST001,59,25100,High,Medium,Stationery,4701.79
+C401,Chakradev Kannan,ST001,37,48000,High,Low,Stationery,3302.00
+C402,Christopher Amble,ST003,20,39400,Medium,Medium,Personal Care,5038.62
+C403,Charvi Kakar,ST003,71,47500,High,Low,Electronics,3758.96
+C404,Aadhya Mann,ST002,21,25300,Medium,Low,Household,1705.08
+C405,Jagdish Amble,ST002,29,16700,Medium,Medium,Personal Care,4018.71
+C406,Qushi Gill,ST002,19,12800,High,Low,Household,1407.75
+C407,Lajita Walia,ST002,45,21600,High,Low,Household,3045.83
+C408,Xiti Pandya,ST001,52,31100,Medium,High,Household,7513.08
+C409,Mekhala Basak,ST001,36,34000,Low,Low,Household,2298.33
+C410,Anirudh Sharaf,ST001,22,116100,Low,Medium,Household,11760.04
+C411,Dhriti Sanghvi,ST003,24,73500,Low,Medium,Electronics,7253.33
+C412,Omisha Mann,ST001,72,23600,Low,Low,Household,2781.75
+C413,Nidhi Bail,ST001,64,48400,Medium,Medium,Groceries,8574.50
+C414,Onveer Sharma,ST002,72,32000,High,Low,Personal Care,3479.71
+C415,Gaurang Sarkar,ST001,48,34200,Medium,Medium,Stationery,6130.21
+C416,Yagnesh Sarin,ST001,49,44300,Low,Low,Household,2100.08
+C417,Farhan Randhawa,ST002,63,56200,Medium,Low,Groceries,3212.58
+C418,Harinakshi Kant,ST002,53,33200,Medium,Medium,Stationery,4493.25
+C419,Om Bose,ST002,43,71800,High,High,Personal Care,15303.04
+C420,Yashvi Hari,ST003,34,21300,Low,High,Household,6657.38
+C421,Indali Divan,ST001,46,40100,Medium,High,Electronics,7997.12
+C422,Harshil Dhingra,ST003,21,166900,Medium,Medium,Electronics,13426.25
+C423,Rudra Ghose,ST003,29,45200,Medium,Medium,Groceries,6512.38
+C424,Faqid Goel,ST003,60,88000,Medium,Medium,Groceries,7605.71
+C425,Ucchal Sen,ST002,68,42100,Medium,High,Personal Care,9959.54
+C426,Diya Dora,ST002,23,55100,Medium,Medium,Household,8128.96
+C427,Ekansh Singh,ST002,23,38800,High,Medium,Stationery,4161.12
+C428,Chavvi Maharaj,ST002,22,36400,Low,Medium,Household,5397.96
+C429,Indira Tripathi,ST001,63,26100,High,Medium,Stationery,4017.33
+C430,Dayita Shenoy,ST003,36,50700,Low,Low,Household,2615.83
+C431,Baljiwan Bhandari,ST002,36,25000,High,Medium,Groceries,4510.17
+C432,Bhavini Bose,ST003,18,57700,Medium,Medium,Personal Care,6575.04
+C433,Yashica Rajagopalan,ST002,74,72700,Low,High,Household,12320.50
+C434,Benjamin Sengupta,ST001,43,48900,Medium,Medium,Groceries,6237.04
+C435,Ekanta Soni,ST002,64,34200,Medium,High,Household,7974.42
+C436,David Seshadri,ST002,59,51300,Low,Medium,Personal Care,7819.38
+C437,Hemal Chad,ST002,26,33800,Medium,High,Groceries,9851.58
+C438,Balveer Kota,ST001,64,66900,Low,Low,Personal Care,4523.42
+C439,Reva Viswanathan,ST001,49,14600,High,High,Stationery,6074.00
+C440,Januja Pradhan,ST002,53,33300,Low,Medium,Household,5222.92
+C441,Lila Rege,ST002,29,13400,High,Low,Groceries,2112.08
+C442,Charles Natt,ST003,67,17600,Medium,Low,Household,1498.75
+C443,Forum Chandra,ST001,72,84700,Low,Low,Stationery,5712.50
+C444,Bhanumati Krishnan,ST001,41,65400,Low,Medium,Electronics,6751.75
+C445,Gauri Bumb,ST001,23,26900,High,Medium,Stationery,4999.83
+C446,Inaya Mukherjee,ST002,67,17500,High,High,Household,6713.04
+C447,Kai Chad,ST002,69,12000,High,Medium,Stationery,2176.33
+C448,Krisha Narasimhan,ST002,47,29700,High,Medium,Personal Care,6306.96
+C449,Girik Sampath,ST003,51,151400,Low,Medium,Personal Care,11964.42
+C450,Andrew Patil,ST001,30,50800,Medium,High,Stationery,10874.71
+C451,Pranit Kala,ST002,21,29400,High,High,Electronics,10907.04
+C452,Vedika Handa,ST001,72,51700,Medium,Low,Household,3082.33
+C453,Laksh Dubey,ST001,46,17000,High,High,Electronics,6649.12
+C454,Chakrika Chaudhuri,ST002,33,34000,High,Medium,Groceries,5972.75
+C455,Gayathri Deep,ST001,58,42200,High,High,Electronics,10818.62
+C456,Mitesh Gaba,ST002,19,38100,Low,High,Personal Care,8089.25
+C457,Noah Sarma,ST002,22,61800,Low,Medium,Personal Care,6785.00
+C458,Nirja Patla,ST003,32,48300,Medium,Low,Personal Care,3496.67
+C459,Sachi Mane,ST002,44,57800,Low,Medium,Electronics,7357.71
+C460,Vivaan Walla,ST002,39,27400,High,Low,Groceries,3568.04
+C461,Dayamai Singh,ST002,28,65500,Low,High,Personal Care,12908.46
+C462,Jhalak Sastry,ST001,38,98000,Low,Low,Stationery,4357.92
+C463,Baghyawati Raja,ST001,37,23500,Medium,Medium,Stationery,4154.58
+C464,Neel Iyengar,ST002,48,24500,Low,High,Electronics,9466.83
+C465,Zashil Ben,ST003,50,83400,Low,Low,Household,3141.08
+C466,Kamya Chauhan,ST001,69,36000,Medium,Medium,Electronics,6245.08
+C467,Bhavani Chacko,ST002,64,86600,Low,Medium,Stationery,8081.88
+C468,Anjali Sengupta,ST003,34,31400,High,Medium,Electronics,4828.79
+C469,Rajeshri Chand,ST003,70,89000,Medium,Low,Stationery,4750.96
+C470,Shravya Palla,ST002,48,43000,Medium,Low,Electronics,2875.33
+C471,Oeshi Bera,ST002,28,46100,Low,Medium,Electronics,6980.08
+C472,Yadavi Prakash,ST002,37,94600,Medium,Medium,Stationery,9103.08
+C473,Libni Bumb,ST003,61,32800,High,Medium,Household,3689.21
+C474,Udarsh Bala,ST001,65,23800,High,Low,Household,1736.25
+C475,Hardik Nayak,ST003,39,31300,High,Medium,Personal Care,6306.67
+C476,Laksh Barad,ST001,27,51300,Low,Medium,Groceries,7207.21
+C477,Urmi Dewan,ST003,29,16900,High,Low,Personal Care,2255.33
+C478,Saumya Ahluwalia,ST001,24,56800,Low,Medium,Household,7414.62
+C479,Anirudh Kunda,ST001,58,29700,High,Medium,Groceries,6738.33
+C480,Mason Wable,ST001,47,75200,Low,Medium,Groceries,7849.29
+C481,Indrajit Mani,ST002,44,12000,High,High,Electronics,5543.79
+C482,Charvi Dara,ST001,56,26000,High,Medium,Groceries,3720.88
+C483,William Saini,ST001,66,15800,High,Medium,Household,3781.42
+C484,Dev Choudhry,ST002,64,25400,High,Low,Electronics,2700.75
+C485,Amol Varma,ST002,25,45800,Medium,Low,Electronics,3076.83
+C486,Maanas Manne,ST003,52,36200,Medium,Low,Personal Care,3054.46
+C487,Aarav Pandit,ST003,69,34800,High,High,Household,9305.62
+C488,Omaja Grover,ST002,62,36600,Medium,High,Electronics,10007.75
+C489,Jalsa Bir,ST001,37,44700,Low,Low,Personal Care,4930.04
+C490,Madhavi Singhal,ST001,40,23000,Medium,Low,Personal Care,1780.33
+C491,Lila Prakash,ST003,69,59000,Medium,Medium,Electronics,6302.00
+C492,Amol Parikh,ST001,19,57600,Medium,Medium,Groceries,8363.58
+C493,Hemani Khosla,ST002,48,49400,Low,Medium,Groceries,7659.96
+C494,Gaurangi Deol,ST003,24,54300,Low,Medium,Personal Care,7076.83
+C495,Indira Nigam,ST003,69,47100,Low,High,Electronics,9981.38
+C496,Ucchal Srinivas,ST002,20,122500,Low,Low,Stationery,6571.00
+C497,Krishna Bhatnagar,ST002,19,38100,Low,Medium,Groceries,6295.38
+C498,Balhaar Memon,ST002,37,33800,Medium,Medium,Electronics,3868.25
+C499,Caleb Iyengar,ST003,29,26400,Medium,Medium,Stationery,4746.42
+C500,Diya Mukherjee,ST001,46,22700,High,High,Electronics,6430.88
+C501,Urvashi Kulkarni,ST001,35,20200,High,Low,Electronics,2595.25
+C502,Rayaan Mangal,ST002,38,24500,High,Medium,Stationery,4037.50
+C503,Champak Narula,ST001,50,38500,Medium,Medium,Household,7236.71
+C504,Jeet Pillai,ST002,50,48100,Medium,High,Household,9962.33
+C505,Mugdha Sarraf,ST002,72,41100,Low,Medium,Personal Care,5897.62
+C506,Harinakshi Grover,ST003,45,26300,Medium,Medium,Personal Care,2088.58
+C507,Widisha Pillai,ST003,50,65600,Low,High,Personal Care,11150.96
+C508,Fitan Samra,ST002,57,60100,Low,High,Electronics,10210.17
+C509,Qushi Gole,ST003,28,36600,Low,Medium,Household,5655.33
+C510,Ekani Chauhan,ST001,56,27900,High,High,Groceries,7253.08
+C511,Falak Merchant,ST002,67,54100,Medium,Low,Stationery,4228.58
+C512,Sanaya Sandhu,ST001,36,44400,Low,Medium,Household,5836.29
+C513,Sachi Panchal,ST003,28,18000,High,High,Electronics,6679.46
+C514,Brijesh Pandit,ST003,38,38500,Medium,Medium,Stationery,5946.46
+C515,Anvi Bhandari,ST003,33,46200,Medium,Medium,Groceries,5976.42
+C516,Nidra Patla,ST003,51,24400,High,High,Groceries,7413.75
+C517,Azaan Dhar,ST003,68,44400,Low,High,Stationery,8645.83
+C518,Bakhshi Date,ST001,52,18000,Medium,High,Personal Care,5963.62
+C519,Warinder Peri,ST003,25,83400,Low,Medium,Stationery,9213.17
+C520,Leela Bali,ST002,36,79500,Medium,High,Personal Care,15298.08
+C521,Shivani Prabhakar,ST002,57,34800,Low,Low,Stationery,2290.08
+C522,Sachi Bose,ST002,37,48900,Medium,Medium,Electronics,6222.75
+C523,Jeevika Rao,ST002,52,12000,High,Medium,Household,4343.67
+C524,Arya Krish,ST001,58,21200,High,High,Groceries,11779.75
+C525,Atharv Grewal,ST001,37,34000,High,High,Groceries,12480.62
+C526,Zarna Ram,ST001,55,22200,Medium,Medium,Groceries,4686.54
+C527,Adweta Lad,ST002,41,59300,Medium,Medium,Groceries,8940.04
+C528,Tanish Mangal,ST003,25,120000,Low,Medium,Household,9292.79
+C529,Ryan Das,ST002,39,20900,Low,Medium,Stationery,3085.12
+C530,Ethan Seth,ST002,43,25200,High,Medium,Personal Care,5651.75
+C531,Sai Chahal,ST002,18,45500,Low,Low,Groceries,4778.12
+C532,Idika Bhattacharyya,ST002,69,97000,Low,Medium,Household,8928.04
+C533,Charita Dugar,ST001,48,20400,Medium,High,Household,7882.50
+C534,Janaki Trivedi,ST003,20,45900,Low,Medium,Groceries,5712.12
+C535,Jairaj Iyer,ST001,68,108900,Low,High,Household,16731.54
+C536,Warjas Tak,ST002,67,16100,Medium,Medium,Personal Care,3980.79
+C537,Jalsa Pillay,ST003,18,19800,High,Medium,Groceries,5190.25
+C538,Kai Chadha,ST002,27,31700,High,Low,Household,2692.25
+C539,Dayamai Rao,ST003,39,30000,High,Medium,Personal Care,3819.08
+C540,Nirja Rout,ST001,47,62500,Medium,Medium,Household,6778.71
+C541,Jeremiah Nadig,ST003,60,45700,High,Low,Groceries,2795.12
+C542,Shivani Shukla,ST002,42,15100,Medium,Low,Household,1772.08
+C543,Kabir Gopal,ST003,53,53100,Medium,Medium,Personal Care,6878.92
+C544,Rachita Thakkar,ST002,18,29100,High,Medium,Groceries,8318.25
+C545,Jeet Vasa,ST003,56,80600,Medium,Medium,Household,7151.17
+C546,Daksha Gala,ST003,71,28300,Low,Low,Personal Care,2547.54
+C547,Ekantika Kar,ST002,48,28200,Medium,Medium,Groceries,7078.00
+C548,Zilmil Mander,ST003,44,53900,High,Medium,Groceries,6857.92
+C549,Zashil Hegde,ST003,35,60900,Medium,Medium,Stationery,7525.21
+C550,Jeremiah Mitter,ST002,73,51200,Medium,Medium,Groceries,6810.71
+C551,Yadavi Ganguly,ST003,19,15800,High,Low,Household,2479.29
+C552,Onveer Nazareth,ST002,34,53800,Low,High,Electronics,10253.25
+C553,Ayush Bumb,ST002,26,22600,High,Low,Stationery,2779.17
+C554,Alka Kade,ST001,68,45500,Medium,Medium,Household,7271.42
+C555,Azaan Tank,ST001,45,18300,High,Low,Personal Care,2021.62
+C556,Chasmum Subramanian,ST003,71,51100,Medium,Medium,Personal Care,7975.62
+C557,Nidra Mishra,ST002,56,25700,Medium,Low,Groceries,1653.75
+C558,Elijah Bhasin,ST002,50,19800,High,High,Groceries,7795.58
+C559,Ria Sagar,ST001,48,59200,High,Medium,Personal Care,8412.38
+C560,Ucchal Jani,ST002,29,45700,Low,Medium,Stationery,6245.25
+C561,Maanas Munshi,ST003,50,28500,High,Low,Electronics,2873.54
+C562,Hemani Rastogi,ST003,57,88900,Low,Low,Stationery,4087.58
+C563,Kamala Varma,ST001,73,31400,High,Medium,Stationery,5044.54
+C564,Eiravati Khurana,ST002,49,40700,Medium,Medium,Electronics,5898.00
+C565,Jason Loke,ST002,72,46400,High,Medium,Electronics,7088.62
+C566,Yug Dhaliwal,ST002,72,28400,High,High,Personal Care,8052.00
+C567,Chandresh Mannan,ST002,48,51800,Medium,Medium,Stationery,7043.33
+C568,Omya Kothari,ST002,43,29800,High,High,Groceries,10978.75
+C569,Falak Munshi,ST002,26,31900,Low,Low,Personal Care,3411.25
+C570,Nathaniel Tara,ST002,33,84600,High,High,Stationery,17913.71
+C571,Wishi Morar,ST002,68,22600,High,Medium,Groceries,4248.33
+C572,Arin Chana,ST002,26,12000,High,Medium,Groceries,3280.21
+C573,Yashasvi Shankar,ST003,41,97000,Low,High,Stationery,12056.04
+C574,Tanveer Pandit,ST003,58,162600,Low,Medium,Groceries,12375.29
+C575,Chandresh Manda,ST002,31,32000,Medium,High,Household,10412.75
+C576,Upma Mangal,ST003,74,13800,High,Medium,Household,3779.00
+C577,Hritik Sankar,ST003,55,33700,High,Low,Household,3061.62
+C578,Aishani Pau,ST001,19,34200,High,Medium,Groceries,4048.42
+C579,Jasmit Bath,ST002,32,36000,Low,Medium,Personal Care,5593.42
+C580,Charan Hayer,ST001,60,21700,High,High,Personal Care,7981.92
+C581,Bhavya Borah,ST003,68,55000,Medium,High,Groceries,12107.25
+C582,Yamini Seshadri,ST001,71,53400,Medium,Low,Household,3784.29
+C583,Jagat Dave,ST002,67,17600,Medium,Low,Electronics,1927.62
+C584,Meera Prakash,ST001,22,58800,Medium,Low,Groceries,3438.04
+C585,Jasmit Dhawan,ST002,60,123700,Low,Medium,Stationery,10804.38
+C586,Yashodhara Ratti,ST003,24,44000,High,Low,Household,2759.25
+C587,Chakradev Barad,ST002,22,33200,Low,Medium,Personal Care,5268.38
+C588,Gauri Som,ST003,58,37000,Medium,Medium,Stationery,4464.83
+C589,Manthan Varma,ST003,45,56100,Medium,High,Personal Care,11790.96
+C590,Falak Nagar,ST003,55,15400,High,Low,Personal Care,2641.17
+C591,Maya Mistry,ST001,67,43800,Medium,Medium,Personal Care,4597.17
+C592,Yashica Upadhyay,ST003,21,32300,Medium,Low,Household,2484.62
+C593,Chandani Soman,ST001,48,110500,Low,High,Personal Care,14632.46
+C594,Jyoti Narula,ST002,66,36300,High,Low,Groceries,3908.54
+C595,Omaja Morar,ST003,43,100100,Medium,Low,Stationery,4472.50
+C596,Urvi Lanka,ST002,48,21800,Medium,Low,Electronics,2561.67
+C597,Charan Srinivasan,ST002,46,55300,Low,High,Stationery,10922.38
+C598,Lajita Divan,ST002,70,47700,Low,Low,Stationery,2294.67
+C599,Azad Choudhary,ST003,20,24800,High,Medium,Electronics,4119.92
+C600,Anirudh Sastry,ST002,68,44100,Low,Medium,Personal Care,7150.00
+C601,Omya Doshi,ST002,65,77900,Medium,High,Stationery,14625.25
+C602,Samar Roy,ST003,65,33500,Medium,Low,Household,3762.50
+C603,David Devi,ST001,41,15800,High,Low,Groceries,2165.75
+C604,Ekta Sridhar,ST001,47,39600,Low,Medium,Stationery,7513.46
+C605,Dipta Ghose,ST002,39,24400,High,Low,Household,1406.46
+C606,Hema Pandya,ST003,32,33100,High,Medium,Electronics,5285.71
+C607,Veda Handa,ST001,68,38200,High,Medium,Groceries,5985.50
+C608,Arya Misra,ST001,47,15700,High,Medium,Personal Care,1759.75
+C609,Chameli Mani,ST001,59,16400,High,Low,Household,2797.38
+C610,Vrinda Nadig,ST003,23,52100,Medium,Medium,Groceries,7679.92
+C611,Ikshita Mahal,ST001,63,30000,High,Low,Personal Care,1951.58
+C612,Jairaj Raghavan,ST002,56,12000,High,Medium,Electronics,3620.33
+C613,Hemani Dhingra,ST003,75,61600,Low,Low,Groceries,4665.17
+C614,Brijesh Mani,ST001,25,46500,Low,High,Household,11073.67
+C615,Hiral Sathe,ST002,49,27000,High,Medium,Electronics,6633.29
+C616,Varenya Kala,ST002,47,19400,High,Low,Groceries,3507.42
+C617,Anika Magar,ST003,49,63300,Low,Low,Stationery,3566.33
+C618,Ikbal Khatri,ST002,21,48500,Low,Medium,Stationery,6553.21
+C619,Chandresh Wali,ST002,45,148300,Low,Low,Stationery,5639.62
+C620,Viraj Ben,ST001,35,50400,Medium,Low,Groceries,4775.00
+C621,Odika Narayanan,ST003,53,49500,Low,High,Electronics,11485.67
+C622,Harish Devan,ST003,31,36500,Medium,Medium,Stationery,5562.67
+C623,Nakul Ray,ST001,43,62700,Low,Low,Groceries,5418.46
+C624,Vansha Iyengar,ST002,53,56400,Low,Medium,Personal Care,7919.50
+C625,Ekani Mangal,ST003,21,79600,Low,Low,Electronics,3751.67
+C626,Gaurav Kata,ST001,63,30000,High,High,Personal Care,10613.21
+C627,Parth Sahni,ST001,59,31500,Medium,Low,Household,2258.33
+C628,Balhaar Ranganathan,ST002,21,30700,High,Medium,Stationery,5571.33
+C629,Quincy Mann,ST001,21,61800,Low,High,Electronics,10637.67
+C630,Aditya Misra,ST001,67,91200,Low,Low,Household,5299.83
+C631,Gautami Mane,ST002,34,31100,Medium,Low,Stationery,2993.75
+C632,Wakeeta Desai,ST001,67,31700,High,Medium,Groceries,4761.96
+C633,Anjali Hans,ST002,46,47500,Low,High,Personal Care,10712.62
+C634,Ganga Gaba,ST002,37,34900,Low,Medium,Electronics,3840.50
+C635,Aarini Grewal,ST002,33,67500,Low,Medium,Personal Care,7547.71
+C636,Geetika Merchant,ST001,56,12000,High,High,Groceries,7901.21
+C637,Parth Ravi,ST003,24,25400,Low,High,Household,6042.88
+C638,Yutika Narang,ST001,41,26000,High,Medium,Stationery,4438.50
+C639,Nandini Chandran,ST003,38,12000,High,Medium,Personal Care,2176.83
+C640,Logan Sood,ST002,26,23500,High,Medium,Household,5191.21
+C641,Yuvraj Ahuja,ST003,38,24200,Low,Low,Electronics,2753.42
+C642,Leela Keer,ST001,48,35800,Medium,High,Groceries,11026.21
+C643,Amara Narayan,ST001,57,73800,Low,Low,Stationery,3232.25
+C644,Advay Lal,ST002,23,35000,Medium,Low,Groceries,2039.79
+C645,Warinder Bhatia,ST001,68,22700,High,High,Personal Care,8208.29
+C646,Udyati Mohanty,ST001,68,38800,Low,Medium,Household,6330.83
+C647,Nidra Thakkar,ST002,58,71200,Medium,Low,Groceries,4146.29
+C648,Jacob Merchant,ST003,71,23400,High,Low,Personal Care,2159.25
+C649,Timothy Kanda,ST001,42,24200,Medium,Medium,Groceries,7013.54
+C650,Vanya Dua,ST003,65,54400,Medium,High,Groceries,12109.92
+C651,Kashvi Sagar,ST003,60,35400,High,Low,Household,3635.46
+C652,Tejas Kota,ST003,50,57100,Medium,Low,Personal Care,2623.00
+C653,Sanya Wable,ST002,28,39700,Medium,Medium,Stationery,4517.00
+C654,Faras Choudhury,ST002,50,58800,Low,High,Personal Care,12385.21
+C655,Yashasvi Jain,ST002,70,22600,High,Low,Personal Care,2260.83
+C656,Nitesh Narang,ST002,75,39700,Medium,High,Personal Care,10044.50
+C657,Jackson Jha,ST003,43,35600,Low,High,Groceries,7266.92
+C658,Gavin Uppal,ST001,32,20500,High,Low,Groceries,3025.46
+C659,Christopher Setty,ST001,61,16900,High,High,Household,9273.67
+C660,Yochana Sagar,ST001,22,58300,Low,Medium,Personal Care,8297.50
+C661,Dalbir Shere,ST003,26,33000,High,Medium,Personal Care,6348.21
+C662,Anthony Randhawa,ST002,50,22800,Low,Medium,Electronics,4797.21
+C663,Aarush Kamdar,ST002,75,37900,High,High,Personal Care,10734.29
+C664,Chakradev Sampath,ST003,37,74400,Low,High,Groceries,12491.00
+C665,Devansh Bhasin,ST003,43,12000,High,High,Stationery,6784.29
+C666,Urmi Balay,ST001,36,17600,High,High,Personal Care,7408.96
+C667,Nilima Gole,ST003,43,24100,High,Medium,Stationery,2678.75
+C668,Osha Prasad,ST003,18,89300,Low,High,Personal Care,16541.54
+C669,Saumya Purohit,ST001,52,46700,Low,High,Household,11606.75
+C670,Faris Zacharia,ST003,52,61000,Low,Low,Electronics,4255.58
+C671,Ijaya Dani,ST002,36,21400,High,Low,Groceries,2828.88
+C672,Maya Wadhwa,ST002,33,21600,High,Medium,Stationery,4396.79
+C673,Udant Aggarwal,ST002,62,51200,Medium,High,Groceries,12447.00
+C674,Chanchal Sheth,ST001,28,41300,Medium,Low,Electronics,3368.75
+C675,Ladli Karpe,ST001,20,54100,Medium,Medium,Groceries,8797.96
+C676,Triveni Pal,ST001,20,36100,Low,Low,Household,3154.17
+C677,Anya Gulati,ST001,69,46600,Low,Medium,Personal Care,4944.92
+C678,Azad Saini,ST002,39,43600,High,Medium,Stationery,6538.04
+C679,Wridesh Jhaveri,ST002,23,61400,Low,Low,Stationery,5386.25
+C680,Harrison Bandi,ST001,68,62300,Low,High,Household,11966.62
+C681,Chanakya Konda,ST002,26,16400,Medium,Low,Household,799.83
+C682,Neelima Sarna,ST002,37,12000,High,High,Stationery,5837.25
+C683,Teerth Bhalla,ST002,19,69400,Low,Low,Electronics,2865.21
+C684,Yahvi Mann,ST003,57,76900,High,High,Household,15526.83
+C685,Eiravati Nagi,ST002,58,22800,High,Medium,Household,6064.33
+C686,Chasmum Dhar,ST003,61,14400,Medium,Low,Personal Care,1395.12
+C687,Odika Mital,ST001,33,42200,High,Low,Stationery,3224.92
+C688,Darsh Gill,ST003,37,66700,Low,Low,Personal Care,4458.83
+C689,Warhi Batta,ST003,72,107500,Low,Medium,Personal Care,8709.79
+C690,Lakshmi Vohra,ST003,65,53100,Medium,High,Personal Care,10139.92
+C691,Omaja Rege,ST002,20,32600,Medium,Medium,Household,6218.29
+C692,Charita Puri,ST002,58,24500,High,Medium,Groceries,3607.88
+C693,Urvashi Khosla,ST002,65,40300,Low,Medium,Groceries,8134.17
+C694,Charita Dhawan,ST002,50,33900,Medium,Medium,Personal Care,4916.00
+C695,Dalbir Sachar,ST003,55,22900,Medium,Medium,Personal Care,3142.29
+C696,Krish Rama,ST003,18,123400,Low,Medium,Groceries,12000.33
+C697,Aadhya Jani,ST002,19,106800,Medium,Medium,Stationery,11836.38
+C698,Farhan Sengupta,ST001,20,74700,Medium,High,Stationery,14721.04
+C699,George Wason,ST002,27,24100,High,Medium,Personal Care,5307.62
+C700,Charan Loyal,ST001,75,64000,High,Low,Groceries,5309.25
+C701,Balveer Bora,ST001,54,56900,Low,Low,Stationery,4560.12
+C702,Teerth Srinivas,ST001,63,51000,Medium,Medium,Groceries,5168.21
+C703,Gaurangi Mitter,ST003,35,79500,Low,Medium,Household,8781.33
+C704,Siddharth Gupta,ST001,72,56700,Low,High,Stationery,12564.58
+C705,Varenya Kibe,ST001,29,60100,Low,Medium,Household,7344.46
+C706,Mekhala Khatri,ST001,70,56800,Low,Medium,Groceries,8133.12
+C707,Barkha Rai,ST003,19,48200,Low,High,Electronics,9488.04
+C708,Jagrati Morar,ST002,19,15000,High,Low,Groceries,3634.54
+C709,Jagvi Varghese,ST001,22,41900,Low,High,Personal Care,8975.79
+C710,Unnati Chaudhari,ST001,63,29500,High,Low,Personal Care,3523.46
+C711,Ekaja Jani,ST002,32,19800,Medium,Medium,Groceries,2754.92
+C712,Dhriti Sachdev,ST001,44,100900,High,High,Electronics,18192.42
+C713,Timothy Dhingra,ST002,45,103500,Low,High,Personal Care,16326.00
+C714,Advika Sahni,ST002,63,84500,Low,High,Electronics,15014.00
+C715,Michael Hayre,ST003,38,46000,Low,Medium,Electronics,6064.96
+C716,Victor Raghavan,ST001,18,84100,High,High,Household,13974.38
+C717,Xalak Nazareth,ST002,40,40300,High,Medium,Household,6879.42
+C718,Vrinda Swaminathan,ST001,34,44700,Medium,Medium,Groceries,6524.75
+C719,Om Pandey,ST003,60,21900,Medium,Low,Groceries,2264.04
+C720,Logan Suresh,ST003,61,49800,Medium,Low,Groceries,3248.42
+C721,Daniel Viswanathan,ST003,23,41400,Low,Medium,Groceries,5339.75
+C722,Falan Bava,ST002,63,19500,High,Low,Electronics,2660.54
+C723,Nitara Devan,ST001,22,38900,High,Medium,Electronics,7315.12
+C724,Ekansh Dora,ST003,53,38300,Medium,High,Groceries,9898.71
+C725,Tejas Tiwari,ST003,40,107500,Low,High,Electronics,13830.04
+C726,Kashvi Bhasin,ST001,35,65400,Low,Low,Groceries,5076.83
+C727,Vinaya Babu,ST002,46,40300,High,High,Household,9918.54
+C728,Nisha Arora,ST002,36,45900,High,Low,Electronics,3491.29
+C729,Anvi Wason,ST003,64,41000,High,Medium,Personal Care,5072.71
+C730,Anay Thakkar,ST002,74,35800,Low,High,Personal Care,10124.71
+C731,Praneel Chhabra,ST002,65,22100,High,Low,Household,2911.21
+C732,Manthan Khosla,ST002,43,36800,High,Low,Personal Care,2520.71
+C733,Zayyan Pandya,ST001,47,26500,Low,Low,Stationery,3131.17
+C734,Mekhala Brar,ST002,43,20100,High,Medium,Electronics,4227.42
+C735,Nidra Sharaf,ST001,64,53000,Medium,High,Electronics,13583.25
+C736,Upkaar Mital,ST003,50,49600,Medium,Low,Groceries,2774.92
+C737,Azad Chander,ST002,45,15000,Low,Low,Personal Care,1539.83
+C738,Ladli Purohit,ST002,41,37400,Medium,Medium,Stationery,6034.88
+C739,Daksh Andra,ST001,39,69200,Low,Low,Stationery,4288.50
+C740,Fitan Tata,ST001,50,71600,Low,Medium,Household,8053.67
+C741,Garima Chandran,ST002,57,70300,Low,High,Household,13173.71
+C742,Victor Kakar,ST001,43,40900,Medium,High,Household,9499.54
+C743,Anika Batra,ST001,64,25100,High,High,Electronics,9544.42
+C744,Avni Bali,ST003,65,22000,High,Medium,Household,4663.62
+C745,Divya Babu,ST002,42,48300,Medium,High,Household,11305.25
+C746,Maanas Rao,ST002,70,49300,Low,Low,Groceries,4763.08
+C747,Chandani Gaba,ST002,28,81200,Low,Low,Personal Care,5094.71
+C748,Lopa Zachariah,ST003,72,73200,Low,Medium,Stationery,6390.04
+C749,Leena Dey,ST001,35,37200,High,Low,Groceries,3612.62
+C750,Xiti Pal,ST003,50,20200,High,High,Stationery,5915.17
+C751,Guneet Sarkar,ST003,34,33600,Medium,Medium,Electronics,4519.00
+C752,Faqid Oak,ST002,43,45100,High,High,Stationery,9969.62
+C753,Eta Balan,ST002,37,35800,Low,Medium,Personal Care,6227.08
+C754,Shravya Swaminathan,ST003,58,29100,Low,Medium,Groceries,4728.42
+C755,Ishani Prashad,ST002,22,46000,Medium,Medium,Personal Care,6843.75
+C756,Quincy Rai,ST002,66,30300,Medium,Low,Groceries,2600.46
+C757,Chakrika Koshy,ST002,70,28300,High,Medium,Personal Care,5198.46
+C758,Fitan Loyal,ST001,50,47500,Low,Medium,Electronics,5750.67
+C759,Lajita Dube,ST001,49,32100,High,High,Groceries,12215.46
+C760,Edhitha Patel,ST002,58,45700,High,Medium,Groceries,6888.75
+C761,Gavin Ahluwalia,ST001,29,46500,Medium,Low,Electronics,4099.58
+C762,Sai Parsa,ST002,61,21400,High,Medium,Groceries,4778.25
+C763,Harsh Deo,ST002,30,30700,Low,Medium,Personal Care,5092.42
+C764,Rachit Sankar,ST003,57,88200,Medium,Low,Personal Care,3950.33
+C765,Yauvani Reddy,ST001,35,21100,High,Medium,Household,5187.12
+C766,Atharv Chakraborty,ST002,61,12500,High,Low,Electronics,1447.54
+C767,Girik Nair,ST002,63,14400,Medium,Low,Groceries,1926.12
+C768,Advik Manne,ST001,30,40600,High,Medium,Stationery,6419.96
+C769,Lipika Chad,ST001,53,40700,High,Low,Groceries,2696.00
+C770,Omkaar Rai,ST001,46,37500,High,Medium,Electronics,6515.46
+C771,Liam Luthra,ST001,35,78000,Low,Low,Household,3328.38
+C772,Amrita Tailor,ST001,52,12000,High,Medium,Electronics,2388.46
+C773,Dev Ganesh,ST002,75,49700,High,Low,Groceries,4484.79
+C774,Anya Sama,ST002,18,94400,Low,High,Stationery,16126.46
+C775,Veda Bose,ST001,73,21500,Medium,Low,Groceries,1788.42
+C776,Zayan Koshy,ST001,67,32500,High,Medium,Personal Care,4914.00
+C777,Rohan Shankar,ST001,48,26400,High,Medium,Household,5221.96
+C778,Krishna Modi,ST002,53,24500,High,Low,Groceries,3240.71
+C779,Meghana Natarajan,ST001,39,33400,High,Medium,Personal Care,8497.79
+C780,Forum Sarraf,ST002,25,87700,Low,High,Household,15170.38
+C781,Qushi Deshpande,ST001,51,109900,Medium,High,Groceries,18459.21
+C782,Ekani Iyer,ST001,65,33300,Low,Medium,Groceries,5478.17
+C783,Dipta Goel,ST003,31,114100,Low,Low,Stationery,5309.21
+C784,Eiravati Manne,ST001,59,40800,Medium,Medium,Electronics,5577.33
+C785,Xavier Nanda,ST001,61,104900,Medium,Medium,Stationery,8685.08
+C786,Avni Ramaswamy,ST001,61,38000,Low,Low,Household,4180.58
+C787,Ishaan Iyengar,ST003,37,43000,Low,High,Stationery,11923.25
+C788,Avi Shenoy,ST002,40,48900,Low,Medium,Groceries,7735.62
+C789,Raksha Manne,ST002,42,200000,Low,Medium,Household,14945.79
+C790,Nilima Tata,ST003,67,63900,Low,Medium,Personal Care,5978.54
+C791,Chavvi Khurana,ST001,70,27100,Medium,Medium,Groceries,5654.62
+C792,Mitesh Sampath,ST003,42,68200,Medium,Low,Groceries,3741.58
+C793,Ethan Sen,ST001,74,32800,Medium,High,Household,9164.62
+C794,Nandini Warrior,ST002,51,30600,High,Low,Personal Care,2588.96
+C795,Balhaar Parsa,ST002,40,65900,Low,High,Groceries,10035.79
+C796,Ikbal Kothari,ST002,18,40700,High,High,Personal Care,10404.67
+C797,Ojas Basu,ST003,53,46600,Medium,Medium,Personal Care,7670.58
+C798,Garima Sani,ST001,55,40300,Low,Low,Electronics,3917.42
+C799,Advaith Chaudhari,ST003,74,48100,Medium,Low,Stationery,3123.54
+C800,Tristan Uppal,ST002,59,50500,High,Medium,Electronics,4944.38
+C801,Sanaya Prasad,ST002,19,13800,High,Medium,Personal Care,3599.04
+C802,Ubika Tella,ST003,50,57700,Low,High,Household,11256.79
+C803,Hemani Bakshi,ST001,61,23300,High,Medium,Personal Care,4683.08
+C804,Henry Merchant,ST003,46,18100,Medium,High,Personal Care,6547.58
+C805,Frederick D’Alia,ST002,42,38700,High,Low,Personal Care,3715.62
+C806,Ijaya Muni,ST002,64,41900,High,Medium,Personal Care,6339.33
+C807,Tamanna Jhaveri,ST001,53,27300,High,Low,Stationery,3400.17
+C808,Ijaya Soni,ST002,57,63200,Medium,Medium,Personal Care,7306.42
+C809,Raksha Sethi,ST002,44,19100,High,Low,Stationery,2279.46
+C810,Ekalinga Mital,ST002,34,32000,High,Low,Household,4149.67
+C811,Ishwar Bajaj,ST001,48,29000,Medium,High,Groceries,12373.12
+C812,Ikbal Gala,ST001,73,39000,Medium,Medium,Groceries,7682.42
+C813,Zaitra Ghosh,ST003,52,46600,High,Low,Personal Care,5171.25
+C814,Ganga Sandhu,ST001,59,23000,Medium,Low,Household,3031.08
+C815,Vincent Ravel,ST002,25,59600,Low,Medium,Electronics,6671.83
+C816,Quincy Sankaran,ST003,75,41400,Low,Medium,Groceries,5780.29
+C817,Ayush Hora,ST001,32,14100,Medium,Low,Stationery,2736.50
+C818,Pushti Ramachandran,ST001,74,13600,Medium,Medium,Personal Care,3994.42
+C819,Tanish Jha,ST002,43,39700,High,Low,Personal Care,1981.83
+C820,Dev Chaudry,ST001,71,35400,High,Medium,Electronics,6621.96
+C821,Jasmit Nanda,ST002,69,37800,High,Medium,Electronics,5678.62
+C822,Tanvi Comar,ST002,61,39400,Low,Low,Groceries,3243.58
+C823,Vrishti Wable,ST002,71,45300,High,Low,Stationery,3505.83
+C824,Lipika Ramanathan,ST002,53,67400,High,Low,Household,4299.79
+C825,Ijaya Pandey,ST002,67,21700,Medium,Low,Personal Care,2107.25
+C826,Orinder Mishra,ST002,27,21000,High,Medium,Household,4597.96
+C827,Krish Munshi,ST001,22,21900,Low,High,Household,8511.00
+C828,William Mody,ST002,49,46900,Medium,High,Personal Care,8578.83
+C829,Qadim Prakash,ST003,64,79300,Low,Medium,Stationery,9199.25
+C830,Yasti Rama,ST002,62,31600,High,Medium,Household,4935.54
+C831,Lakshit Rajagopal,ST002,48,12000,Medium,Medium,Household,4094.00
+C832,Quincy Sur,ST001,48,15700,High,High,Stationery,5919.92
+C833,Ojas Suri,ST001,53,25300,High,Low,Groceries,2629.46
+C834,Logan Grover,ST001,68,29400,Medium,Low,Stationery,1997.92
+C835,Shravya Bera,ST001,66,32000,Low,Medium,Household,5554.54
+C836,Aditya Sundaram,ST003,24,40900,Low,Low,Stationery,2780.12
+C837,Robert Rajagopalan,ST001,52,33700,Medium,Medium,Household,4563.29
+C838,Nilima Swamy,ST003,40,71200,Low,High,Personal Care,11354.42
+C839,Sachi Suresh,ST001,64,27600,Low,High,Groceries,7933.46
+C840,Fitan Balasubramanian,ST001,47,24900,High,Low,Personal Care,2007.58
+C841,Brinda Bali,ST002,75,52100,Low,Medium,Groceries,8094.88
+C842,Umang Yogi,ST001,43,17200,Medium,Medium,Personal Care,3771.54
+C843,Om Shankar,ST003,57,49600,Low,Medium,Personal Care,6526.79
+C844,Yasti Chowdhury,ST003,24,42300,High,Medium,Household,4943.33
+C845,Amrita Peri,ST003,72,36900,High,Low,Household,2939.12
+C846,Ridhi Kamdar,ST001,26,95800,Low,High,Groceries,13748.00
+C847,Harsh Kota,ST003,39,28400,High,High,Personal Care,10316.96
+C848,Bachittar Sengupta,ST001,66,124200,Low,Medium,Household,11241.71
+C849,Ijaya Chahal,ST003,74,35300,Medium,Medium,Household,5574.29
+C850,Jacob Khalsa,ST002,46,19800,High,Medium,Electronics,3429.38
+C851,Indali Sangha,ST001,46,41600,Medium,Medium,Electronics,6021.75
+C852,Liam Jhaveri,ST001,20,22100,High,Low,Electronics,3671.67
+C853,Daniel Panchal,ST001,74,26500,Medium,Medium,Stationery,5456.46
+C854,Om Naik,ST001,18,49800,Medium,Low,Stationery,2615.33
+C855,Bimala Loke,ST003,19,54300,Medium,High,Electronics,11079.50
+C856,Krishna Sabharwal,ST003,45,28400,Low,Medium,Electronics,3386.17
+C857,Aradhana Date,ST003,18,68900,High,Medium,Personal Care,8782.25
+C858,Zaid Dhingra,ST001,27,75600,Low,Medium,Household,6944.38
+C859,Yug Ramaswamy,ST002,54,88100,Low,High,Groceries,16485.50
+C860,Lucky Luthra,ST001,58,53500,High,Low,Personal Care,3428.54
+C861,Keya Seth,ST002,35,84700,Low,Low,Groceries,4198.25
+C862,Girik Rau,ST001,64,14200,Medium,Low,Electronics,1857.88
+C863,Jyoti Sha,ST001,53,33600,Low,Medium,Groceries,4196.33
+C864,Falak Agate,ST002,31,24800,High,High,Stationery,9979.79
+C865,Tara Parmar,ST001,59,42700,Low,Low,Personal Care,2901.04
+C866,Mitali Kamdar,ST002,52,29200,High,High,Electronics,8864.46
+C867,Siddharth Talwar,ST002,65,36500,Medium,Low,Household,2177.29
+C868,Ekantika Mander,ST001,26,112600,Low,Medium,Stationery,9095.21
+C869,Kalpit Sundaram,ST003,31,36400,Medium,Low,Stationery,3061.83
+C870,Chanakya Batra,ST002,35,50200,Low,Medium,Personal Care,4932.92
+C871,Tripti Babu,ST003,37,35200,High,Medium,Electronics,5243.00
+C872,Nakul Sastry,ST002,69,41700,High,Medium,Groceries,7406.04
+C873,Aadi Sangha,ST002,60,40100,Low,Low,Groceries,3726.33
+C874,Kevin Mittal,ST002,49,51200,Low,High,Electronics,10741.79
+C875,Anusha Chander,ST003,49,75900,Low,High,Electronics,14070.83
+C876,Zashil Butala,ST002,69,99000,Medium,Medium,Groceries,11086.25
+C877,Noah Ben,ST001,43,47400,Low,Medium,Household,6137.62
+C878,Dalaja Kaur,ST001,31,55300,High,High,Groceries,15365.17
+C879,Gavin Chandran,ST002,25,21200,High,Low,Household,2140.54
+C880,Tanay Sood,ST001,37,38100,Low,High,Groceries,7380.12
+C881,Kevin Kara,ST001,55,67100,Low,Low,Electronics,4179.08
+C882,Aditya Anand,ST001,45,64400,Low,High,Stationery,12487.54
+C883,Jai Sami,ST002,42,44900,Low,Low,Household,4414.79
+C884,Vanya Bobal,ST001,45,65100,Medium,Low,Groceries,3586.67
+C885,Leela Chakraborty,ST002,74,52400,Low,Medium,Stationery,6744.92
+C886,Harshil Munshi,ST003,75,77400,Low,Medium,Stationery,6213.46
+C887,Chandani Devan,ST003,27,46900,Medium,High,Stationery,9582.62
+C888,Kiaan Dhar,ST001,24,32900,Low,High,Electronics,7038.17
+C889,Abhiram Gala,ST002,32,48100,Low,Low,Personal Care,3408.29
+C890,Indali Kala,ST002,67,12000,High,Low,Stationery,1705.79
+C891,Nisha Savant,ST002,44,49400,Low,Medium,Stationery,6047.17
+C892,Gabriel Chaudhry,ST002,68,12000,High,Medium,Groceries,3764.17
+C893,Jatin Rajagopalan,ST001,55,15500,High,Medium,Stationery,4459.38
+C894,Pushti Murty,ST003,50,51300,Medium,High,Household,11996.00
+C895,Yug Malhotra,ST001,34,52000,Low,High,Household,10516.54
+C896,Yuvraj Mane,ST003,37,21100,Medium,Low,Household,2524.33
+C897,Charvi Jha,ST002,26,27000,High,Medium,Personal Care,4855.92
+C898,Manya Merchant,ST001,48,85000,Low,Medium,Electronics,8964.08
+C899,Wriddhish Talwar,ST003,34,30700,High,Medium,Household,4587.29
+C900,Isaiah Khosla,ST001,34,137300,Low,Low,Stationery,5978.92
+C901,Ekavir Wable,ST003,20,40000,Medium,Medium,Household,6241.58
+C902,Jalsa Nadig,ST002,64,50100,Low,Medium,Groceries,7978.33
+C903,Lila Salvi,ST001,72,97300,Low,Low,Electronics,5259.67
+C904,Orinder Sinha,ST001,46,43000,Low,High,Household,7383.58
+C905,Anay Bir,ST003,49,23000,Medium,Medium,Personal Care,4643.71
+C906,Adweta Kale,ST001,71,37700,Medium,Medium,Household,5523.46
+C907,Darpan Rao,ST003,47,39200,Low,Medium,Stationery,4421.54
+C908,Yachana Sagar,ST003,54,18900,High,High,Personal Care,6330.08
+C909,Neelima Butala,ST002,42,34700,Medium,Low,Household,2849.12
+C910,Arunima Chacko,ST001,47,26600,Medium,Low,Electronics,2261.25
+C911,Farhan Vaidya,ST002,48,66500,Low,Medium,Household,7920.88
+C912,Nachiket Yadav,ST003,59,40800,High,Medium,Electronics,6952.75
+C913,Mahika Bhatti,ST001,53,34200,Medium,Low,Personal Care,2087.21
+C914,Rajeshri Khare,ST001,47,37700,Medium,High,Electronics,9950.33
+C915,Yash Chadha,ST001,22,45200,Medium,Low,Stationery,4263.96
+C916,Jack Setty,ST002,70,56200,High,Low,Groceries,4056.67
+C917,Dayamai Gill,ST003,69,23100,Low,Medium,Household,3094.67
+C918,Advik Devan,ST002,28,22600,High,High,Electronics,8682.83
+C919,Nihal Taneja,ST002,35,73400,Low,High,Groceries,11321.04
+C920,Zansi Lad,ST001,74,31900,High,Medium,Stationery,5774.21
+C921,Kamya Date,ST001,36,18300,High,Medium,Groceries,4596.29
+C922,Jacob Balan,ST001,65,51100,Medium,Medium,Household,7889.25
+C923,Pushti Magar,ST003,63,51600,Medium,Medium,Stationery,7573.29
+C924,Adya Bose,ST002,67,17200,High,Low,Personal Care,2810.92
+C925,Tamanna Vaidya,ST002,18,45400,Medium,Medium,Electronics,7969.88
+C926,Christopher Tata,ST003,46,59900,Low,High,Groceries,11500.29
+C927,Jhalak Dugar,ST001,50,49100,Low,Medium,Groceries,6725.08
+C928,Harshil D’Alia,ST001,66,56600,Low,Medium,Groceries,6917.58
+C929,Yashodhara Agate,ST001,31,18500,High,Medium,Groceries,3996.42
+C930,Advik Konda,ST003,35,48000,Low,Medium,Household,4200.21
+C931,Urmi Patla,ST002,28,33900,Medium,Low,Groceries,1449.58
+C932,Mason Gola,ST002,62,30700,Low,Medium,Groceries,4411.42
+C933,Oni Kapur,ST001,75,64600,Medium,High,Household,12978.58
+C934,Yuvraj Saha,ST001,26,90200,Medium,Low,Groceries,3928.67
+C935,Anika Brahmbhatt,ST002,31,107300,Low,Medium,Groceries,11735.83
+C936,Jagdish Thakkar,ST002,35,82400,Medium,Low,Household,4783.79
+C937,Praneel Kapoor,ST003,69,37700,Medium,Low,Stationery,3047.92
+C938,Nandini Biswas,ST003,43,48600,Medium,High,Household,10002.42
+C939,Barkha Mukhopadhyay,ST002,34,61000,Medium,Medium,Household,9256.17
+C940,Gabriel Shan,ST003,36,42800,Medium,Medium,Stationery,5195.54
+C941,Jyoti Iyer,ST003,52,43000,Medium,Low,Personal Care,4421.12
+C942,Daksha Kibe,ST002,40,62900,High,High,Groceries,13663.88
+C943,Jyoti Tak,ST002,26,38700,Medium,Low,Groceries,4328.38
+C944,Yatan Dora,ST003,65,26800,Medium,Medium,Household,5443.00
+C945,Nimrat Bajwa,ST001,42,31800,High,Low,Household,2685.25
+C946,Hiral Andra,ST003,32,56700,Medium,Low,Electronics,2995.88
+C947,Aarav Puri,ST001,60,40100,Low,Medium,Electronics,7066.58
+C948,Hemang Jha,ST002,61,48200,High,Low,Groceries,4061.71
+C949,Oni Swamy,ST003,26,57800,Medium,Medium,Stationery,7349.58
+C950,Lucky Mammen,ST002,22,32500,Low,Low,Personal Care,2823.88
+C951,Caleb Kata,ST002,20,60600,High,Medium,Stationery,7103.33
+C952,Kashish Shanker,ST002,62,49300,Medium,High,Electronics,10949.38
+C953,Girish Tiwari,ST001,54,20300,Medium,Medium,Household,3255.96
+C954,Meera Borde,ST001,63,88400,High,Low,Household,5298.25
+C955,Radhika De,ST001,54,30400,High,Medium,Household,6234.17
+C956,Bishakha Lal,ST002,41,16100,High,High,Household,6632.79
+C957,Maya Narain,ST002,52,22500,High,Low,Groceries,3132.79
+C958,Sneha Magar,ST001,59,22800,High,Low,Electronics,2944.21
+C959,Falan Jain,ST003,41,41200,Medium,High,Stationery,10190.96
+C960,Ikbal Dugal,ST002,71,34400,Medium,Low,Stationery,3549.29
+C961,Nitesh Sengupta,ST002,70,33200,High,Medium,Electronics,3653.71
+C962,Dipta Ray,ST002,64,56200,Medium,High,Household,10596.12
+C963,Ishita Johal,ST001,75,48200,Medium,Low,Household,3465.96
+C964,Darika Sheth,ST003,40,47600,Low,Medium,Personal Care,5109.71
+C965,Jagdish Chana,ST002,24,50100,Medium,Medium,Stationery,5611.00
+C966,Daksha Baria,ST001,46,56100,Medium,Medium,Household,7769.17
+C967,Falak Divan,ST003,61,12500,Medium,High,Personal Care,5087.17
+C968,Yuvraj Parekh,ST003,63,32700,Low,Low,Stationery,2880.88
+C969,Yochana Bawa,ST002,40,12100,High,Medium,Stationery,3140.17
+C970,Abha Ghosh,ST003,34,40800,Low,High,Groceries,10302.75
+C971,Nidhi Sethi,ST003,43,39900,Medium,Low,Stationery,3596.33
+C972,Girindra Shere,ST001,64,71100,Low,High,Household,12872.04
+C973,Logan Dara,ST002,21,76900,High,Low,Electronics,4441.79
+C974,David Kapadia,ST002,37,44700,Low,Medium,Personal Care,5791.08
+C975,Rudra Rattan,ST001,31,30400,High,Low,Stationery,2496.67
+C976,Frado Lad,ST001,64,52200,Low,Medium,Groceries,9043.71
+C977,Anthony Bhattacharyya,ST001,45,29900,High,High,Household,11764.00
+C978,Sachi Dave,ST002,23,40000,High,High,Groceries,12644.75
+C979,Garima Das,ST003,33,68800,Low,High,Electronics,12283.88
+C980,Triya Bedi,ST003,20,29400,High,Medium,Stationery,4215.79
+C981,Rachita Rana,ST001,45,62300,Low,High,Electronics,15022.33
+C982,Ayushman Raja,ST001,75,58100,Medium,Medium,Household,7379.88
+C983,Orinder Pandya,ST002,50,23700,High,High,Electronics,8909.12
+C984,Rachit Maharaj,ST002,68,68300,Medium,Medium,Personal Care,7865.29
+C985,Sanaya Dixit,ST003,61,58700,High,High,Stationery,13005.04
+C986,Yatan Merchant,ST003,69,42300,Low,Low,Personal Care,3002.21
+C987,Nisha Srinivas,ST003,36,26300,Low,Medium,Personal Care,4521.42
+C988,Gagan Mammen,ST003,73,24900,Medium,Medium,Stationery,4709.67
+C989,Laksh Saini,ST003,31,29800,High,Low,Stationery,3166.83
+C990,Zaid Bahl,ST002,43,53900,Medium,Low,Stationery,3501.50
+C991,Jagrati Srinivasan,ST001,57,23600,High,High,Groceries,9091.00
+C992,Hemangini Thakkar,ST001,34,50900,Low,Medium,Household,5902.83
+C993,Lipika Madan,ST002,33,20200,High,Low,Stationery,2742.46
+C994,Atharv Nagar,ST001,25,35800,Low,Medium,Groceries,5364.38
+C995,Ayushman Mand,ST001,18,42500,High,Medium,Personal Care,7327.54
+C996,Urmi Wagle,ST003,47,153500,High,Medium,Electronics,11582.29
+C997,Viraj Dutta,ST001,75,18800,High,High,Stationery,5046.17
+C998,Yug Khosla,ST003,30,89900,Medium,High,Personal Care,14317.96
+C999,Daksh Kanda,ST003,43,43400,Medium,Medium,Personal Care,5301.54
+C1000,Isha Ghose,ST002,72,50200,Low,Medium,Stationery,6219.92

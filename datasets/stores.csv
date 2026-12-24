@@ -1,0 +1,4 @@
+store_id,organization_id,store_name,location,monthly_rent,customer_capacity
+ST001,ORG001,SmartRetail Central,Coimbatore,50000,200
+ST002,ORG001,SmartRetail East,Chennai,85000,260
+ST003,ORG001,SmartRetail North,Madurai,45000,180

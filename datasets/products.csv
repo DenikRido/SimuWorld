@@ -1,0 +1,21 @@
+product_id,product_name,category,selling_price,purchase_cost,supplier_id,demand_weight
+P001,Wireless Mouse,Electronics,800,500,S001,1
+P002,Keyboard,Electronics,1500,940,S001,1
+P003,Headphones,Electronics,2000,1200,S001,1
+P004,Bluetooth Speaker,Electronics,3500,2050,S001,1
+P005,Rice 10 kg,Groceries,950,680,S002,12
+P006,Coffee 500 g,Groceries,720,450,S002,10
+P007,Cooking Oil 5 L,Groceries,950,740,S002,13
+P008,Almonds 1 kg,Groceries,1250,860,S002,6
+P009,Laundry Powder 5 kg,Household,1150,710,S003,9
+P010,Dishwash Gel 2 L,Household,520,295,S003,8
+P011,Floor Cleaner 3 L,Household,650,380,S003,6
+P012,Cotton Bath Towel Set,Household,1590,800,S003,3
+P013,Shampoo 1 L,Personal Care,990,540,S004,7
+P014,Soap 8 Pack,Personal Care,420,235,S004,9
+P015,Skin Care Kit,Personal Care,1650,780,S004,5
+P016,Sunscreen 150 ml,Personal Care,990,530,S004,4
+P017,Notebook 6 Pack,Stationery,480,255,S005,5
+P018,Artist Pencil Set,Stationery,890,470,S005,3
+P019,A4 Paper 5 Reams,Stationery,1750,1190,S005,2
+P020,Hardcover Sketchbook,Stationery,620,325,S005,2
